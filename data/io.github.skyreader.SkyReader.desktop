@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=SkyReader
+Comment=Inspect and edit Skylanders figure backups
+Icon=io.github.skyreader.SkyReader
+Exec=skyreader %f
+Terminal=false
+Categories=Utility;
+StartupWMClass=skyreader

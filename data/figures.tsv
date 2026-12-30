@@ -1,0 +1,653 @@
+0	0	Whirlwind
+0	5634	Polar Whirlwind
+0	6145	Series 2 Whirlwind
+0	6162	Whirlwind (Stone)
+0	7170	Polar Whirlwind
+0	10245	Horn Blast Whirlwind
+0	14352	Elite Whirlwind
+1	0	Sonic Boom
+1	6145	Series 2 Sonic Boom
+1	6161	Sonic Boom (Glow in the Dark)
+1	6163	Sonic Boom (Sparkle/Glitter)
+2	0	Warnado
+2	8710	LightCore Warnado
+3	0	Lightning Rod
+3	6145	Series 2 Lightning Rod
+3	6164	Lightning Rod (Iridescent)
+4	0	Bash
+4	6145	Series 2 Bash
+5	0	Terrafin
+5	6145	Series 2 Terrafin
+5	10245	Knockout Terrafin
+5	14352	Elite Terrafin
+6	0	Dino-Rang
+6	18448	Elite Dino-Rang
+7	0	Prism Break
+7	4614	LightCore Prism Break
+7	4628	Prism Break (LightCore Rare)
+7	6145	Series 2 Prism Break
+7	10245	Hyper Beam Prism Break
+8	0	Sunburn
+9	0	Eruptor
+9	4614	LightCore Eruptor
+9	6145	Series 2 Eruptor
+9	6164	Eruptor (White Flocked)
+9	10245	Lava Barf Eruptor
+9	11266	Volcanic Eruptor
+9	14340	Eruptor (UNRELEASED Macy Day?)
+9	14352	Elite Eruptor
+10	0	Ignitor
+10	5635	Legendary Ignitor
+10	6145	Series 2 Ignitor
+10	7171	Legendary Ignitor
+11	0	Flameslinger
+11	6145	Series 2 Flameslinger
+11	6146	Flameslinger (Golden/Bronze)
+12	0	Zap
+12	6145	Series 2 Zap
+13	0	Wham-Shell
+13	8710	LightCore Wham-Shell
+14	0	Gill Grunt
+14	6145	Series 2 Gill Grunt
+14	6167	Gill Grunt (Metallic)
+14	10245	Anchors Away Gill Grunt
+14	14341	Tidal Wave Gill Grunt
+14	14345	Tidal Wave Gill Grunt
+14	14352	Elite Gill Grunt
+15	0	Slam Bam
+15	6145	Series 2 Slam Bam
+15	7171	Legendary Slam Bam
+15	18448	Elite Slam Bam
+16	0	Spyro
+16	6145	Series 2 Spyro
+16	10245	Mega Ram Spyro
+16	11266	Dark Mega Ram Spyro
+16	14352	Elite Spyro
+17	0	Voodood
+17	14353	Elite Voodood
+17	18448	Voodood (Eon's Elite)
+18	0	Double Trouble
+18	6145	Series 2 Double Trouble
+18	7170	Royal Double Trouble
+19	0	Trigger Happy
+19	6145	Series 2 Trigger Happy
+19	10245	Big Bang Trigger Happy
+19	11266	Springtime Trigger Happy
+19	14352	Elite Trigger Happy
+20	0	Drobot
+20	4614	LightCore Drobot
+20	6145	Series 2 Drobot
+21	0	Drill Sergeant
+21	6145	Series 2 Drill Sergeant
+22	0	Boomer
+22	18448	Elite Boomer
+23	0	Wrecking Ball
+23	6145	Series 2 Wrecking Ball
+23	6164	Wrecking Ball (Iridescent)
+24	0	Camo
+24	10245	Thorn Horn Camo
+25	0	Zook
+25	6145	Series 2 Zook
+25	6162	Zook (Stone)
+25	18448	Elite Zook
+26	0	Stealth Elf
+26	6145	Series 2 Stealth Elf
+26	7171	Legendary Stealth Elf
+26	10245	Ninja Stealth Elf
+26	11266	Dark Stealth Elf
+26	14352	Elite Stealth Elf
+27	0	Stump Smash
+27	6145	Series 2 Stump Smash
+27	6164	Stump Smash (White Flocked)
+28	0	Dark Spyro
+29	0	Hex
+29	4614	LightCore Hex
+29	6145	Series 2 Hex
+30	0	Chop Chop
+30	6145	Series 2 Chop Chop
+30	6148	Chop Chop (Metallic Blue)
+30	10245	Twin Blade Chop Chop
+30	10262	Chop Chop (Green)
+30	14352	Elite Chop Chop
+31	0	Ghost Roaster
+31	18448	Elite Ghost Roaster
+32	0	Cynder
+32	6145	Series 2 Cynder
+32	6161	Cynder (Glow in the Dark)
+32	10245	Phantom Cynder
+32	14345	Cynder (UNRELEASED Series 4)
+32	14352	Cynder (UNRELEASED Eon's Elite)
+100	4096	Jet-Vac
+100	4614	LightCore Jet-Vac
+100	5123	Legendary Jet-Vac
+100	10245	Turbo Jet-Vac
+100	14341	Full Blast Jet-Vac
+101	4614	Swarm
+102	4614	Crusher
+102	5634	Granite Crusher
+103	4096	Flashwing
+103	5122	Jade Flashwing
+103	8710	LightCore Flashwing
+103	14337	Flashwing (UNRELEASED Series 2)
+104	4614	Hot Head
+104	4627	Hot Head (Sparkle/Glitter)
+105	4096	Hot Dog
+105	4117	Hot Dog (Color Shift)
+105	5122	Molten Hot Dog
+105	10245	Fire Bone Hot Dog
+105	10266	Hot Dog (Red Frito-Lay)
+105	10267	Hot Dog (Green Frito-Lay)
+105	10268	Hot Dog (Purple Frito-Lay)
+106	4096	Chill
+106	4614	LightCore Chill
+106	5635	Legendary Chill
+106	10245	Blizzard Chill
+107	4614	Thumpback
+108	4096	Pop Fizz
+108	4614	LightCore Pop Fizz
+108	5122	Punch Pop Fizz
+108	10245	Super Gulp Pop Fizz
+108	14341	Fizzy Frenzy Pop Fizz
+108	15362	Love Potion Pop Fizz
+109	4614	Ninjini
+109	5634	Scarlet Ninjini
+110	4614	Bouncer
+110	5635	Legendary Bouncer
+111	4096	Sprocket
+111	4115	Sprocket (Sparkle/Glitter)
+111	10245	Heavy Duty Sprocket
+111	10265	Sprocket (Heavy Metal)
+112	4614	Tree Rex
+112	5634	Gnarly Tree Rex
+113	4096	Shroomboom
+113	4119	Shroomboom (Metallic)
+113	4614	LightCore Shroomboom
+113	14337	Sure Shot Shroomboom
+113	14341	Sure Shot Shroomboom
+114	4614	Eye-Brawl
+114	4628	Eye-Brawl (Iridescent)
+114	4629	Eye-Brawl (Pumpkin)
+115	4096	Fright Rider
+115	4113	Fright Rider (Glow in the Dark)
+115	4117	Fright Rider (Halloween)
+200	0	Anvil Rain
+200	8192	Anvil Rain
+201	0	Platinum Hidden Treasure
+201	2	Platinum Treasure Chest (UNRELEASED)
+201	8192	Hidden Treasure
+202	0	Healing Elixir
+203	0	Ghost Pirate Swords
+203	8192	Ghost Pirate Swords
+204	0	Time Twister Hourglass
+205	0	Sky-Iron Shield
+205	8192	Sky-Iron Shield
+206	0	Winged Boots
+207	0	Sparx the Dragonfly
+208	4614	Dragonfire Cannon
+208	5634	Golden Dragonfire Cannon
+209	4614	Scorpion Striker
+210	12289	Biter's Bane (Log Holder)
+210	12290	Biter's Bane (Magic Log Holder)
+210	12296	Sorcerous Skull (Skull)
+210	12299	Axe of Illusion (Axe)
+210	12302	Arcane Hourglass (Hourglass)
+210	12306	Spell Slapper (Magic Totem)
+210	12309	Rune Rocket (Rocket)
+211	12289	Tidal Tiki (Tiki)
+211	12290	Wet Walter (Log Holder)
+211	12292	Instant Wet Walter (Water Log Holder)
+211	12294	Flood Flask (Jughead)
+211	12295	Soaking Staff (Angel)
+211	12299	Aqua Axe (Axe)
+211	12310	Frost Helm (Flying Helmet)
+211	13318	Legendary Flood Flask (Jughead)
+212	12291	Breezy Bird (Toucan)
+212	12294	Drafty Decanter (Jughead)
+212	12302	Tempest Timer (Hourglass)
+212	12304	Cloudy Cobra (Snake)
+212	12305	Storm Warning (Screamer)
+212	12312	Cyclone Sabre (Sword)
+213	12292	Spirit Sphere (Orb)
+213	12296	Spectral Skull (Skull)
+213	12299	Haunted Hatchet (Axe)
+213	12300	Grim Gripper (Hand)
+213	12304	Spooky Snake (Snake)
+213	12311	Dream Piercer (Captain's Hat)
+213	13316	Legendary Spirit Sphere (Undead Orb)
+213	13320	Legendary Spectral Skull (Skull)
+214	12289	Tech Totem (Tiki)
+214	12295	Automatic Angel (Angel)
+214	12297	Factory Flower (Scepter)
+214	12300	Grabbing Gadget (Hand)
+214	12310	Makers Mana (Flying Helmet)
+214	12314	Topsy Techy (Handstand)
+215	12289	Fire Flower (Scepter)
+215	12293	Eternal Flame (Torch)
+215	12297	Fire Flower (Fire Scepter)
+215	12305	Scorching Stopper (Screamer)
+215	12306	Searing Spinner (Totem)
+215	12311	Spark Spear (Captain's Hat)
+215	12315	Blazing Belch (Yawn)
+216	12291	Rock Hawk (Toucan)
+216	12292	Banded Boulder (Orb)
+216	12298	Slag Hammer (Hammer)
+216	12302	Dust of Time (Hourglass)
+216	12306	Spinning Sandstorm (Totem)
+216	12314	Rubble Trouble (Handstand)
+217	12290	Instant Oak Eagle (Life Toucan)
+217	12291	Oak Eagle (Toucan)
+217	12293	Emerald Energy (Torch)
+217	12298	Weed Whacker (Hammer)
+217	12304	Seed Serpent (Snake)
+217	12312	Jade Blade (Sword)
+217	12315	Shrub Shrieker (Yawn)
+218	12308	Shadow Spider (Spider)
+218	12312	Dark Dagger (Sword)
+218	12314	Ghastly Grimace (Handstand)
+219	12303	Heavenly Hawk (Hawk)
+219	12309	Shining Ship (Rocket)
+219	12315	Beam Scream (Yawn)
+220	12318	The Kaos Trap
+220	13343	Ultimate Kaos Trap (Fixed)
+220	13599	Ultimate Kaos Trap
+230	0	Hand of Fate
+230	12288	Hand of Fate
+230	13315	Legendary Hand of Fate
+231	0	Piggy Bank
+231	12288	Piggy Bank
+232	0	Rocket Ram
+232	12288	Rocket Ram
+233	0	Tiki Speaky
+233	12288	Tiki Speaky
+235	20481	Bronze Mystery Chest
+235	20482	Silver Mystery Chest
+235	20483	Gold Mystery Chest
+235	20503	Blue Mystery Chest
+235	20505	Platnium Mystery Chest
+300	0	Dragon's Peak
+301	0	Empire of Ice
+301	8192	Empire of Ice
+302	0	Pirate Seas
+302	8192	Pirate Seas
+303	0	Darklight Crypt
+304	0	Volcanic Vault
+304	8192	Volcanic Vault
+305	12288	Mirror of Mystery
+306	12288	Nightmare Express
+307	12806	Sunscraper Spire
+308	12288	Midnight Museum
+308	12806	Midnight Museum
+310	20480	Gryphon Park Observatory
+311	20480	Enchanted Elven Forest
+404	0	Legendary Bash
+416	0	Legendary Spyro
+419	0	Legendary Trigger Happy
+430	0	Legendary Chop Chop
+450	12288	Gusto
+451	12288	Thunderbolt
+451	12317	Clear Thunderbolt
+452	12288	Fling Kong
+453	12288	Blades
+453	13315	Legendary Blades
+454	12288	Wallop
+455	12288	Head Rush
+455	13314	Nitro Head Rush
+456	12288	Fist Bump
+457	12288	Rocky Roll
+458	12288	Wildfire
+458	13314	Dark Wildfire
+459	12288	Ka-Boom
+460	12288	Trail Blazer
+461	12288	Torch
+462	12288	Snap Shot
+462	12292	Snap Shot (UNRELEASED Event)
+462	13314	Dark Snap Shot
+462	13327	Instant Snap Shot
+463	12288	Lob-Star
+463	13314	Winterfest Lob-Star
+464	12288	Flip Wreck
+465	12288	Echo
+466	12288	Blastermind
+467	12288	Enigma
+468	12288	Déjà Vu
+468	13315	Legendary Déjà Vu
+469	12288	Cobra Cadabra
+469	13314	King Cobra Cadabra
+470	12288	Jawbreaker
+470	13315	Legendary Jawbreaker
+471	12288	Gearshift
+472	12288	Chopper
+473	12288	Tread Head
+474	12288	Bushwhack
+474	13315	Legendary Bushwhack
+475	12288	Tuff Luck
+475	12317	Tuff Luck (Clear)
+476	12288	Food Fight
+476	13314	Dark Food Fight
+476	13327	Instant Food Fight
+477	12288	High Five
+478	12288	Krypt King
+478	13314	Nitro Krypt King
+479	12288	Short Cut
+479	12317	Short Cut (Clear)
+480	12288	Bat Spin
+481	12288	Funny Bone
+482	12288	Knight Light
+483	12288	Spotlight
+484	12288	Knight Mare
+485	12288	Blackout
+502	12288	Bop
+503	12288	Spry
+504	12288	Hijinx
+505	0	Terrabite
+505	12288	Terrabite
+506	12288	Breeze
+507	12288	Weeruptor
+507	13314	Eggsellent Weeruptor
+508	12288	Pet-Vac
+508	13314	Power Punch Pet-Vac
+509	12288	Small Fry
+510	12288	Drobit
+511	0	Gill Runt (Sidekick)
+511	12288	Gill Runt (Mini)
+514	0	Gill Runt
+514	12288	Gill Runt
+519	0	Trigger Snappy
+519	12288	Trigger Snappy
+526	0	Whisper Elf
+526	12288	Whisper Elf
+540	4096	Barkley
+540	12288	Barkley
+540	13314	Gnarly Barkley
+541	4096	Thumpling (Sidekick)
+541	12288	Thumpling
+542	4096	Mini-Jini (Sidekick)
+542	12288	Mini-Jini
+543	4096	Eye-Small (Sidekick)
+543	12288	Eye-Small
+601	20480	King Pen
+601	21506	Dark King Pen
+602	20480	Tri-Tip
+602	21507	Legendary Tri-Tip
+603	20480	Chopscotch
+603	21525	Candy-Coated Chopscotch
+604	20480	Boom Bloom
+605	20480	Pit Boss
+605	21507	Legendary Pit Boss
+606	20480	Barbella
+606	20513	Barbella (Pink)
+607	20480	Air Strike
+607	21517	Egg Bomber Air Strike
+608	20480	Ember
+608	20484	Dec-Ember
+609	20480	Ambush
+610	20480	Dr. Krankcase
+611	20480	Hood Sickle
+611	21506	Steel Plated Hood Sickle
+612	20480	Tae Kwon Crow
+612	21506	Mystical Tae Kwon Crow
+613	20480	Golden Queen
+613	21506	Dark Golden Queen
+614	20480	Wolfgang
+614	21506	WolfGang Dark
+615	20480	Pain-Yatta
+615	20513	Pain-Yatta (Rock Candy)
+616	20480	Mysticat
+617	20480	Starcast
+617	20513	Starcast (Clear/Happy Birthday Ben)
+618	20480	Buckshot
+618	21516	Heartbreaker Buckshot (UNRELEASED)
+619	20480	Aurora
+619	21506	Solar Flare Aurora
+620	20480	Flarewolf
+620	21517	Hard-Boiled Flarewolf
+621	20480	Chompy Mage
+621	21518	Jingle Bell Chompy Mage
+622	20480	Bad Juju
+622	21506	Mystical Bad Juju
+623	20480	Grave Clobber
+624	20480	Blaster-Tron
+625	20480	Ro-Bow
+626	20480	Chain Reaction
+626	20513	Chain Reaction (Orange?)
+627	20480	Kaos
+628	20480	Wild Storm
+629	20480	Tidepool
+630	20480	Crash Bandicoot
+631	20480	Dr. Neo Cortex
+660	20481	Create Your Own Skylander (Card)
+660	20482	Create Your Own Skylander (Foil Card)
+660	20483	Create Your Own Skylander (Special Card)
+661	20484	Create Your Own Skylander (3D Print)
+661	20485	Create Your Own Skylander (Medium 3D Print)
+661	20486	Create Your Own Skylander (Large 3D Print)
+661	20487	Create Your Own Skylander (Unique 3D Print)
+680	20996	Magic Creation Crystal (Pyramid)
+680	21000	Magic Crystal
+680	21019	Magic Creation Crystal (Claw)
+680	22024	Magic Creation Crystal (Legendary Lantern)
+681	21012	Water Creation Crystal (Armor)
+681	21016	Water Creation Crystal (Fanged)
+681	21020	Water Crystal
+682	20994	Air Creation Crystal (Angel)
+682	20999	Air Crystal
+682	21010	Air Creation Crystal (UNRELEASED Acorn)
+683	21001	Undead Crystal
+683	21015	Undead Creation Crystal (Fanged)
+683	21017	Undead Creation Crystal (Claw)
+684	20997	Tech Creation Crystal (UNRELEASED Pyramid)
+684	21005	Tech Creation Crystal (Reactor)
+684	21013	Tech Crystal
+685	20993	Fire Creation Crystal (UNRELEASED Angel)
+685	21007	Fire Crystal
+685	21009	Fire Creation Crystal (Acorn)
+686	21004	Earth Creation Crystal (UNRELEASED Rune)
+686	21011	Earth Creation Crystal (Armor)
+686	21021	Earth Crystal
+687	21008	Life Creation Crystal (Acorn)
+687	21018	Life Creation Crystal (Claw)
+687	21022	Life Crystal
+687	21023	Life Creation Crystal (Rune)
+687	22032	Life Creation Crystal (Legendary Acorn)
+688	20998	Dark Crystal
+688	21002	Dark Creation Crystal (Rune)
+688	21006	Dark Creation Crystal (Reactor)
+689	20995	Light Creation Crystal (UNRELEASED Angel)
+689	21003	Light Crystal
+689	21014	Light Creation Crystal (Fanged)
+689	22038	Light Creation Crystal (Legendary Fanged)
+1000	8192	Boom Jet (Bottom)
+1001	8192	Free Ranger (Bottom)
+1001	9219	Legendary Free Ranger (Bottom)
+1002	8192	Rubble Rouser (Bottom)
+1003	8192	Doom Stone (Bottom)
+1003	8214	Stone (Bronze?)
+1004	8192	Blast Zone (Bottom)
+1004	9218	Dark Blast Zone (Bottom)
+1005	8192	Fire Kraken (Bottom)
+1005	8196	Kraken (Gold)
+1005	9218	Jade Fire Kraken (Bottom)
+1006	8192	Stink Bomb (Bottom)
+1006	8214	Bomb (Gold?)
+1007	8192	Grilla Drilla (Bottom)
+1008	8192	Hoot Loop (Bottom)
+1008	9218	Enchanted Hoot Loop (Bottom)
+1009	8192	Trap Shadow (Bottom)
+1009	8214	Shadow (Silver?)
+1010	8192	Magna Charge (Bottom)
+1010	9218	Nitro Magna Charge (Bottom)
+1011	8192	Spy Rise (Bottom)
+1012	1027	Legendary Night Shift (Bottom)
+1012	8192	Night Shift (Bottom)
+1012	9219	Legendary Night Shift (Bottom)
+1013	8192	Rattle Shake (Bottom)
+1013	9218	Quickdraw Rattle Shake (Bottom)
+1014	8192	Freeze Blade (Bottom)
+1014	9218	Nitro Freeze Blade (Bottom)
+1015	8192	Wash Buckler (Bottom)
+1015	8216	Buckler (Color Shift)
+1015	9218	Dark Wash Buckler (Bottom)
+1999	8192	Template (Bottom)
+2000	8192	Boom Jet (Top)
+2001	8192	Free Ranger (Top)
+2001	9219	Legendary Free Ranger (Top)
+2002	8192	Rubble Rouser (Top)
+2003	8192	Doom Stone (Top)
+2003	8214	Doom (Gold?)
+2004	8192	Blast Zone (Top)
+2004	9218	Dark Blast Zone (Top)
+2005	8192	Fire Kraken (Top)
+2005	8196	Fire (Gold)
+2005	9218	Jade Fire Kraken (Top)
+2006	8192	Stink Bomb (Top)
+2006	8214	Stink (Silver)
+2007	8192	Grilla Drilla (Top)
+2008	8192	Hoot Loop (Top)
+2008	9218	Enchanted Hoot Loop (Top)
+2009	8192	Trap Shadow (Top)
+2009	8214	Trap (Bronze?)
+2010	8192	Magna Charge (Top)
+2010	9218	Nitro Magna Charge (Top)
+2011	8192	Spy Rise (Top)
+2012	8192	Night Shift (Top)
+2012	9219	Legendary Night Shift (Top)
+2013	8192	Rattle Shake (Top)
+2013	9218	Quickdraw Rattle Shake (Top)
+2014	8192	Freeze Blade (Top)
+2014	9218	Nitro Freeze Blade (Top)
+2015	8192	Wash Buckler (Top)
+2015	8216	Wash (Color Shift)
+2015	9218	Dark Wash Buckler (Top)
+2999	8192	Template (Top)
+3000	8192	Scratch
+3001	8192	Pop Thorn
+3002	8192	Slobber Tooth
+3002	9218	Dark Slobber Tooth
+3003	8192	Scorp
+3003	8214	Scorp (Green)
+3004	8192	Fryno
+3004	14337	Hog Wild Fryno
+3004	14341	Hog Wild Fryno
+3005	8192	Smolderdash
+3005	8710	Smolderdash (LightCore)
+3005	8729	Snowderdash
+3006	8192	Bumble Blast
+3006	8710	LightCore Bumble Blast
+3006	9218	Jolly Bumble Blast
+3007	8192	Zoo Lou
+3007	9219	Legendary Zoo Lou
+3008	8192	Dune Bug
+3008	8196	Dune Bug (Red)
+3009	8192	Star Strike
+3009	8710	LightCore Star Strike
+3009	9730	Enchanted Star Strike
+3010	8192	Countdown
+3010	8710	LightCore Countdown
+3010	9218	Kickoff Countdown
+3011	8192	Wind-Up
+3011	9220	VVind-Up (Gear Head)
+3012	8192	Roller Brawl
+3013	8192	Grim Creeper
+3013	8710	LightCore Grim Creeper
+3013	9731	Legendary Grim Creeper
+3014	8192	Rip Tide
+3014	8214	Rip Tide (Green)
+3015	8192	Punk Shock
+3200	8192	Battle Hammer
+3201	8192	Sky Diamond
+3202	8192	Platinum Sheep
+3203	8192	Groove Machine
+3204	8192	UFO Hat
+3220	16384	Jet Stream
+3221	16384	Tomb Buggy
+3221	16414	Tomb Buggy (Dark Bronze)
+3222	16384	Reef Ripper
+3223	16384	Burn-Cycle
+3223	16388	E3 Hot Streak
+3223	16414	Burn-Cycle (Patina)
+3224	16384	Hot Streak
+3224	16388	Hot Streak
+3224	16415	Hot Streak (Mobile Starter Pack)
+3224	17410	Dark Hot Streak
+3224	17423	Instant Hot Streak
+3224	17438	Golden Hot Streak
+3225	16384	Shark Tank
+3226	16384	Thump Truck
+3227	16384	Crypt Crusher
+3228	16384	Stealth Stinger
+3228	17410	Nitro Stealth Stinger
+3228	17423	Instant Stealth Stinger
+3231	16384	Dive Bomber
+3231	17410	Spring Ahead Dive Bomber
+3231	17423	Instant Dive Bomber
+3232	16384	Sky Slicer
+3232	17423	Instant Sky Slicer (Imaginators)
+3233	16384	Clown Cruiser
+3233	17410	Dark Clown Cruiser
+3234	16384	Gold Rusher
+3234	17410	Power Blue Gold Rusher
+3235	16384	Shield Striker
+3235	16414	Shield Striker (Patina)
+3236	16384	Sun Runner
+3236	17311	Legendary Sun Runner
+3236	17411	Legendary Sun Runner
+3237	16384	Sea Shadow
+3237	17410	Dark Sea Shadow
+3237	17423	Instant Sea Shadow (Imaginators)
+3238	16384	Splatter Splasher
+3238	17410	Power Blue Splatter Splasher
+3239	16384	Soda Skimmer
+3239	17410	Nitro Soda Skimmer
+3240	16384	Barrel Blaster
+3240	17410	Dark Barrel Blaster
+3241	16384	Buzz Wing
+3300	8192	Sheep Wreck Island
+3301	8192	Tower of Time
+3302	8710	Fiery Forge
+3303	8710	Arkeyan Crossbow
+3400	16640	Fiesta
+3400	17685	Frightful Fiesta
+3401	16640	High Volt
+3401	16670	High Volt (Patina)
+3402	16640	Splat
+3402	17666	Power Blue Splat
+3406	16640	Stormblade
+3406	16654	Snow-Brite Stormblade
+3411	16640	Smash Hit
+3411	17666	Steel Plated Smash Hit
+3412	16640	Spitfire
+3412	17666	Dark Spitfire
+3412	17679	Instant Spitfire
+3413	16640	Hurricane Jet-Vac
+3413	17667	Legendary Hurricane Jet-Vac
+3414	16640	Double Dare Trigger Happy
+3414	17666	Power Blue Trigger Happy
+3415	16640	Super Shot Stealth Elf
+3415	17666	Dark Super Shot Stealth Elf
+3415	17679	Instant Super Shot Stealth Elf
+3416	16640	Shark Shooter Terrafin
+3417	16640	Bone Bash Roller Brawl
+3417	16670	Bone Bash Roller Brawl (Dark Bronze?)
+3417	17667	Legendary Bone Bash Roller Brawl
+3420	16640	Big Bubble Pop Fizz
+3420	17678	Birthday Bash Big Bubble Pop Fizz
+3421	16640	Lava Lance Eruptor
+3421	16670	Lava Lance Eruptor (Patina?)
+3422	16640	Deep Dive Gill Grunt
+3423	16640	Turbo Charge Donkey Kong
+3423	17666	Dark Turbo Charge Donkey Kong
+3424	16640	Hammer Slam Bowser
+3424	17666	Dark Hammer Slam Bowser
+3425	16640	Dive-Clops
+3425	17678	Missile-Tow Dive-Clops
+3425	17679	Instant Dive-Clops
+3426	16640	Astroblast
+3426	17667	Legendary Astroblast
+3427	16640	Nightfall
+3428	16640	Thrillipede
+3428	17677	Eggcited Thrillipede
+3500	16384	Sky Trophy
+3501	16384	Land Trophy
+3502	16384	Sea Trophy
+3503	16384	Kaos Trophy
+3527	16640	Nightfall (Defective)

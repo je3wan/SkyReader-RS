@@ -1,0 +1,70 @@
+name: Native desktop builds
+on: [push, pull_request, workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  unix:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-24.04, macos-latest]
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Linux dependencies
+        if: runner.os == 'Linux'
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y libadwaita-1-dev libusb-1.0-0-dev libssl-dev xvfb
+      - name: macOS dependencies
+        if: runner.os == 'macOS'
+        run: brew install libadwaita hidapi openssl@3 adwaita-icon-theme dylibbundler
+      - name: Native checks
+        run: |
+          cargo fmt --check
+          cargo clippy --locked --all-targets -- -D warnings
+          cargo test --workspace --locked
+          cargo build --release --locked
+      - name: Test and package Linux
+        if: runner.os == 'Linux'
+        run: |
+          xvfb-run -a target/release/skyreader --smoke-test
+          tar -czf target/SkyReader-Linux-x64.tar.gz README.md LICENSE data -C target/release skyreader
+      - name: Package macOS
+        if: runner.os == 'macOS'
+        run: bash packaging/macos.sh
+      - uses: actions/upload-artifact@v4
+        with:
+          name: SkyReader-${{ runner.os }}-${{ runner.arch }}
+          path: target/SkyReader-*.*
+          if-no-files-found: error
+  windows:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: rustup toolchain install stable-x86_64-pc-windows-gnu --profile minimal --component clippy
+      - uses: msys2/setup-msys2@v2
+        with:
+          msystem: UCRT64
+          update: true
+          path-type: inherit
+          install: >-
+            zip
+            mingw-w64-ucrt-x86_64-gcc
+            mingw-w64-ucrt-x86_64-libadwaita
+            mingw-w64-ucrt-x86_64-adwaita-icon-theme
+            mingw-w64-ucrt-x86_64-hidapi
+            mingw-w64-ucrt-x86_64-openssl
+      - shell: msys2 {0}
+        run: |
+          export RUSTUP_TOOLCHAIN=stable-x86_64-pc-windows-gnu
+          export SKYREADER_LIB_DIR="$(cygpath -am "$MINGW_PREFIX/lib")"
+          cargo clippy --locked --all-targets -- -D warnings
+          cargo test --workspace --locked
+          cargo build --release --locked
+          bash packaging/windows.sh
+      - uses: actions/upload-artifact@v4
+        with:
+          name: SkyReader-Windows-x64
+          path: target/SkyReader-Windows-x64.zip
+          if-no-files-found: error

@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<interface>
+  <object class="AdwWindow" id="window">
+    <property name="title">SkyReader</property>
+    <property name="default-width">700</property>
+    <property name="default-height">770</property>
+    <property name="content">
+      <object class="AdwToolbarView">
+        <child type="top">
+          <object class="AdwHeaderBar">
+            <child type="start">
+              <object class="GtkButton" id="open">
+                <property name="label">_Open</property>
+                <property name="use-underline">true</property>
+                <property name="tooltip-text">Open a figure dump (Ctrl+O)</property>
+              </object>
+            </child>
+            <child type="start">
+              <object class="GtkButton" id="clear">
+                <property name="icon-name">media-eject-symbolic</property>
+                <property name="tooltip-text">Close figure</property>
+                <accessibility><property name="label">Close figure</property></accessibility>
+              </object>
+            </child>
+            <property name="title-widget">
+              <object class="AdwWindowTitle" id="title">
+                <property name="title">SkyReader</property>
+              </object>
+            </property>
+            <child type="end">
+              <object class="GtkButton" id="save">
+                <property name="label">_Save As…</property>
+                <property name="use-underline">true</property>
+                <property name="tooltip-text">Save a figure dump (Ctrl+S)</property>
+                <style><class name="suggested-action"/></style>
+              </object>
+            </child>
+            <child type="end">
+              <object class="GtkButton" id="undo">
+                <property name="icon-name">edit-undo-symbolic</property>
+                <property name="tooltip-text">Revert all edits</property>
+                <accessibility><property name="label">Revert all edits</property></accessibility>
+              </object>
+            </child>
+          </object>
+        </child>
+        <property name="content">
+          <object class="AdwBin" id="page"/>
+        </property>
+        <child type="bottom">
+          <object class="GtkBox">
+            <property name="orientation">vertical</property>
+            <child><object class="GtkLabel" id="status">
+              <property name="wrap">true</property>
+              <property name="margin-start">12</property><property name="margin-end">12</property>
+              <property name="margin-bottom">10</property>
+              <property name="selectable">true</property>
+              <style><class name="caption"/></style>
+            </object></child>
+            <child><object class="GtkSeparator"/></child>
+            <child>
+              <object class="GtkBox">
+                <property name="spacing">8</property>
+                <property name="margin-start">14</property><property name="margin-end">14</property>
+                <property name="margin-top">10</property><property name="margin-bottom">10</property>
+                <child><object class="GtkImage"><property name="icon-name">drive-removable-media-symbolic</property></object></child>
+                <child><object class="GtkLabel" id="connection">
+                  <property name="label">Looking for portal…</property>
+                  <property name="hexpand">true</property><property name="xalign">0</property>
+                  <property name="wrap">true</property>
+                  <style><class name="caption-heading"/></style>
+                </object></child>
+                <child><object class="GtkButton" id="rainbow">
+                  <property name="icon-name">color-select-symbolic</property>
+                  <property name="tooltip-text">Cycle portal lights</property>
+                  <accessibility><property name="label">Cycle portal lights</property></accessibility>
+                </object></child>
+                <child><object class="GtkDropDown" id="slot">
+                  <property name="model"><object class="GtkStringList"><items>
+                    <item>Slot 1</item><item>Slot 2</item>
+                  </items></object></property>
+                  <property name="tooltip-text">Select the figure or Swap Force half</property>
+                  <accessibility><property name="label">Portal slot</property></accessibility>
+                </object></child>
+                <child><object class="GtkButton" id="read"><property name="label">Read</property>
+                  <property name="tooltip-text">Read figure from portal</property>
+                </object></child>
+                <child><object class="GtkButton" id="write"><property name="label">Write…</property>
+                  <property name="tooltip-text">Write to the matching figure</property>
+                </object></child>
+              </object>
+            </child>
+          </object>
+        </child>
+      </object>
+    </property>
+  </object>
+</interface>

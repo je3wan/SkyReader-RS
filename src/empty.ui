@@ -1,0 +1,13 @@
+<interface>
+  <object class="AdwStatusPage" id="content">
+    <property name="title">Open a figure</property>
+    <property name="description">Choose a 1 KB backup or read a figure from a USB portal.&#10;SkyReader detects encrypted and decrypted dumps.</property>
+    <property name="child">
+      <object class="GtkButton" id="start">
+        <property name="label">Open File…</property>
+        <property name="halign">center</property>
+        <style><class name="pill"/><class name="suggested-action"/></style>
+      </object>
+    </property>
+  </object>
+</interface>
