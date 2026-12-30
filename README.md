@@ -25,6 +25,8 @@ For a per-user desktop entry, run `make install` and ensure `$HOME/.local/bin` i
 
 ### macOS
 
+GitHub Actions builds two separate apps. Download `SkyReader-macOS-X64` for Intel Macs or `SkyReader-macOS-ARM64` for Apple Silicon.
+
 Install Rust and Homebrew, then build for the current Mac architecture.
 
 ```sh
